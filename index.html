@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You Business - Marketplace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        body { background-color: #fafafa; }
+    </style>
+</head>
+<body class="max-w-md mx-auto bg-white min-h-screen pb-20">
+
+    <header class="sticky top-0 bg-white border-b z-50 flex justify-between items-center p-4">
+        <h1 class="text-2xl font-bold italic text-blue-700 tracking-tighter">You Business</h1>
+        <div class="flex gap-5 text-xl">
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa-cart-shopping relative">
+                <span class="absolute -top-2 -right-2 bg-red-500 text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center">2</span>
+            </i>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <div class="border-b pb-4 mb-4">
+            <div class="flex items-center p-3 gap-3">
+                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold">TS</div>
+                <div>
+                    <p class="text-sm font-bold">TechStore Atacado</p>
+                    <p class="text-xs text-gray-500">São Paulo, SP</p>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" class="w-full">
+            <div class="p-3">
+                <div class="flex justify-between text-2xl mb-2">
+                    <div class="flex gap-4">
+                        <i class="fa-regular fa-heart"></i>
+                        <i class="fa-regular fa-comment"></i>
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </div>
+                    <i class="fa-regular fa-bookmark"></i>
+                </div>
+                <p class="text-sm"><span class="font-bold">TechStore</span> Lote de Smartwatches Série 8 para revenda.</p>
+                <p class="text-blue-600 font-bold text-lg mt-2">R$ 4.500,00</p>
+                <button class="w-full bg-blue-600 text-white font-bold py-3 mt-3 rounded-lg active:scale-95 transition">COMPRAR AGORA</button>
+            </div>
+        </div>
+
+        <div class="border-b pb-4 mb-4">
+            <div class="flex items-center p-3 gap-3">
+                <div class="w-10 h-10 rounded-full bg-green-600 flex items-center justify-center text-white font-bold">EM</div>
+                <div>
+                    <p class="text-sm font-bold">EcoMove Móveis</p>
+                    <p class="text-xs text-gray-500">Curitiba, PR</p>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600" class="w-full">
+            <div class="p-3">
+                <div class="flex justify-between text-2xl mb-2">
+                    <div class="flex gap-4">
+                        <i class="fa-regular fa-heart"></i>
+                        <i class="fa-regular fa-comment"></i>
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </div>
+                    <i class="fa-regular fa-bookmark"></i>
+                </div>
+                <p class="text-sm"><span class="font-bold">EcoMove</span> Poltronas ergonômicas - Direto da fábrica.</p>
+                <p class="text-blue-600 font-bold text-lg mt-2">R$ 890,00 / un</p>
+                <button class="w-full bg-blue-600 text-white font-bold py-3 mt-3 rounded-lg active:scale-95 transition">VER CATÁLOGO</button>
+            </div>
+        </div>
+    </main>
+
+    <nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white border-t flex justify-around py-4 text-2xl text-gray-400">
+        <i class="fa-solid fa-house text-black"></i>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-square-plus"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+        <i class="fa-regular fa-user"></i>
+    </nav>
+
+</body>
+</html>
